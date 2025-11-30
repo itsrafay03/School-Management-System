@@ -1,13 +1,8 @@
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:google_sign_in/google_sign_in.dart';
-import 'package:school_management/Screens/Leave_Apply/LeaveApply.dart';
-import 'package:school_management/Screens/LoginPage.dart';
 import 'package:school_management/Screens/SplashScreen.dart';
 import 'firebase_options.dart'; // Import the generated firebase_options.dart file
-import 'package:firebase_core/firebase_core.dart';
 
 
 void main() async {
