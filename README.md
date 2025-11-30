@@ -49,8 +49,7 @@ Make sure you have the following installed before running the project:
 
 ### 1 Clone the Repository
 ```bash
-git clone https://github.com/Mr-Irtaza/school-management-system-Flutter-App.git
-cd school-management-system-flutter-app
+https://github.com/itsrafay03/School-Management-System
 ```
 
 ### 2 Install Dependencies
